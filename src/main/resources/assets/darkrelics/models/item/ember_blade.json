@@ -1,0 +1,105 @@
+{
+  "credit": "DarkRelics 3D Model",
+  "textures": {
+    "dark": "minecraft:block/blackstone",
+    "ember": "minecraft:block/magma",
+    "metal": "minecraft:block/netherite_block"
+  },
+  "elements": [
+    {
+      "name": "handle",
+      "from": [7.2, 0, 7.2],
+      "to": [8.8, 5, 8.8],
+      "faces": {
+        "north": {"texture": "#dark"}, "south": {"texture": "#dark"},
+        "east": {"texture": "#dark"}, "west": {"texture": "#dark"},
+        "up": {"texture": "#dark"}, "down": {"texture": "#metal"}
+      }
+    },
+    {
+      "name": "pommel",
+      "from": [6.8, -1, 6.8],
+      "to": [9.2, 0.5, 9.2],
+      "faces": {
+        "north": {"texture": "#metal"}, "south": {"texture": "#metal"},
+        "east": {"texture": "#metal"}, "west": {"texture": "#metal"},
+        "up": {"texture": "#metal"}, "down": {"texture": "#ember"}
+      }
+    },
+    {
+      "name": "guard_center",
+      "from": [5, 5, 6.5],
+      "to": [11, 6.5, 9.5],
+      "faces": {
+        "north": {"texture": "#metal"}, "south": {"texture": "#metal"},
+        "east": {"texture": "#metal"}, "west": {"texture": "#metal"},
+        "up": {"texture": "#metal"}, "down": {"texture": "#metal"}
+      }
+    },
+    {
+      "name": "guard_horn_l",
+      "from": [3.5, 6, 7],
+      "to": [5.5, 8.5, 9],
+      "faces": {
+        "north": {"texture": "#dark"}, "south": {"texture": "#dark"},
+        "east": {"texture": "#dark"}, "west": {"texture": "#dark"},
+        "up": {"texture": "#ember"}, "down": {"texture": "#dark"}
+      }
+    },
+    {
+      "name": "guard_horn_r",
+      "from": [10.5, 6, 7],
+      "to": [12.5, 8.5, 9],
+      "faces": {
+        "north": {"texture": "#dark"}, "south": {"texture": "#dark"},
+        "east": {"texture": "#dark"}, "west": {"texture": "#dark"},
+        "up": {"texture": "#ember"}, "down": {"texture": "#dark"}
+      }
+    },
+    {
+      "name": "blade_core",
+      "from": [7.5, 6.5, 7.6],
+      "to": [8.5, 19, 8.4],
+      "faces": {
+        "north": {"texture": "#ember"}, "south": {"texture": "#ember"},
+        "east": {"texture": "#ember"}, "west": {"texture": "#ember"},
+        "up": {"texture": "#ember"}, "down": {"texture": "#ember"}
+      }
+    },
+    {
+      "name": "blade_edge_l",
+      "from": [6.5, 6.5, 7.4],
+      "to": [7.5, 17, 8.6],
+      "faces": {
+        "north": {"texture": "#dark"}, "south": {"texture": "#dark"},
+        "east": {"texture": "#dark"}, "west": {"texture": "#metal"},
+        "up": {"texture": "#dark"}, "down": {"texture": "#dark"}
+      }
+    },
+    {
+      "name": "blade_edge_r",
+      "from": [8.5, 6.5, 7.4],
+      "to": [9.5, 17, 8.6],
+      "faces": {
+        "north": {"texture": "#dark"}, "south": {"texture": "#dark"},
+        "east": {"texture": "#metal"}, "west": {"texture": "#dark"},
+        "up": {"texture": "#dark"}, "down": {"texture": "#dark"}
+      }
+    },
+    {
+      "name": "blade_tip",
+      "from": [7.2, 17, 7.5],
+      "to": [8.8, 22, 8.5],
+      "faces": {
+        "north": {"texture": "#metal"}, "south": {"texture": "#metal"},
+        "east": {"texture": "#ember"}, "west": {"texture": "#ember"},
+        "up": {"texture": "#ember"}, "down": {"texture": "#metal"}
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": { "rotation": [0, 90, 0], "translation": [0, 2, 1], "scale": [0.9, 0.9, 0.9] },
+    "firstperson_righthand": { "rotation": [0, 90, -15], "translation": [1, 2, 0], "scale": [0.85, 0.85, 0.85] },
+    "gui": { "rotation": [0, 0, -45], "translation": [0, -1, 0], "scale": [0.75, 0.75, 0.75] }
+  }
+}
